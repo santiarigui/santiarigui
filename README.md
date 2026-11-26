@@ -1,16 +1,16 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=8AA4FF&center=true&vCenter=true&width=760&lines=Hola%2C+soy+Santiago+Arrigui;Estudiante+de+Ingenier%C3%ADa+de+Software;Aprendiendo.+Creando.+Construyendo." alt="Hola, soy Santiago Arrigui" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3200&pause=1100&color=8AA4FF&center=true&vCenter=true&width=720&lines=Hola%2C+soy+Santiago+Arrigui;Estudiante+de+Ingenier%C3%ADa+de+Software;Aprendiendo+y+construyendo+con+prop%C3%B3sito." alt="Hola, soy Santiago Arrigui" />
 
   <p>
-    <strong>Software Engineering Student</strong><br/>
+    <strong>Ingeniería de Software</strong> · Universidad de La Salle<br/>
     Bogotá, Colombia
   </p>
 
   <a href="https://github.com/santiarigui">
-    <img src="https://img.shields.io/badge/GitHub-@santiarigui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-santiarigui-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Universidad_de_La_Salle-Software_Engineering-8AA4FF?style=for-the-badge" alt="Universidad de La Salle"/>
+  <img src="https://img.shields.io/badge/AWS-Student_Builder_Group-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS Student Builder Group"/>
 
 </div>
 
@@ -18,87 +18,43 @@
 
 ## Sobre mí
 
-¡Hola! Soy **Santiago**, estudiante de Ingeniería de Software en la **Universidad de La Salle**, en Bogotá, Colombia.
+Soy **Santiago**, estudiante de Ingeniería de Software en la **Universidad de La Salle**, en Bogotá.
 
-Me gusta entender cómo funciona la tecnología y convertir ideas en soluciones útiles. Disfruto aprender construyendo proyectos, explorar herramientas nuevas y mejorar mi forma de resolver problemas.
+Me interesa crear soluciones útiles, entender cómo funcionan las cosas detrás del código y aprender nuevas formas de resolver problemas. Disfruto llevar lo que estudio a pequeños proyectos, experimentar con herramientas y mejorar en cada intento.
 
-Actualmente estoy fortaleciendo mis bases en desarrollo de software, programación, bases de datos y tecnologías cloud.
+También hago parte del **core team de AWS Student Builder Group**, donde sigo acercándome al ecosistema cloud y a la comunidad tecnológica.
 
-- Estudiando y construyendo proyectos académicos y personales.
-- Participando en la comunidad **AWS Student Builder Group**.
-- Explorando el desarrollo backend, la automatización y los servicios cloud.
-- Aprendiendo constantemente y documentando mi camino en tecnología.
-
----
-
-## Tecnologías y herramientas
-
-<div align="center">
-
-  <h3>Lenguajes y desarrollo</h3>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Python, Java, JavaScript, HTML y CSS"/>
-
-  <h3>Bases de datos, cloud y herramientas</h3>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,aws,git,github,vscode&theme=dark" alt="MySQL, PostgreSQL, AWS, Git, GitHub y VS Code"/>
-
-</div>
+## Tecnologías
 
 <p align="center">
-  <sub>Mi stack está en crecimiento: aprendo y aplico nuevas herramientas a medida que los proyectos lo requieren.</sub>
+  <strong>Lenguajes y desarrollo</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=5" alt="Python, Java, JavaScript, HTML y CSS"/>
 </p>
 
----
+<p align="center">
+  <strong>Bases de datos, cloud y herramientas</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,aws,git,github,vscode&perline=6" alt="MySQL, PostgreSQL, AWS, Git, GitHub y Visual Studio Code"/>
+</p>
 
-## En lo que estoy trabajando
+## En qué estoy enfocado
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Desarrollo de software</h3>
-      <p>Fortaleciendo lógica de programación, estructuras de datos, buenas prácticas y diseño de soluciones.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Cloud & AWS</h3>
-      <p>Explorando servicios cloud, fundamentos de arquitectura y el ecosistema de Amazon Web Services.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Backend & datos</h3>
-      <p>Construyendo aplicaciones, trabajando con bases de datos y aprendiendo a conectar diferentes componentes.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Aprendizaje continuo</h3>
-      <p>Transformando retos académicos y personales en oportunidades para experimentar y mejorar.</p>
-    </td>
-  </tr>
-</table>
+- **Desarrollo de software:** lógica, estructuras de datos, buenas prácticas y diseño de soluciones.
+- **Backend y bases de datos:** creación de aplicaciones y trabajo con datos.
+- **Cloud:** exploración de servicios y fundamentos de AWS.
+- **Aprendizaje continuo:** convertir retos académicos y personales en experiencia práctica.
+
+## Un poco de mi camino
+
+Estoy construyendo mi perfil paso a paso: aprendiendo fundamentos, desarrollando proyectos y descubriendo qué tipo de problemas me gusta resolver. En este GitHub iré compartiendo los proyectos que mejor representen ese proceso.
 
 ---
-
-## Mi actividad en GitHub
 
 <div align="center">
 
   <a href="https://github.com/santiarigui">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=santiarigui&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=8AA4FF&icon_color=8AA4FF&text_color=9AA7B7" alt="Estadísticas de GitHub"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santiarigui&layout=compact&hide_border=true&theme=transparent&title_color=8AA4FF&text_color=9AA7B7" alt="Lenguajes más usados"/>
+    <img src="https://img.shields.io/badge/Explora_mis_repositorios-181717?style=flat-square&logo=github&logoColor=white" alt="Explora mis repositorios"/>
   </a>
 
-</div>
-
----
-
-## Conectemos
-
-<div align="center">
-
-  <a href="https://github.com/santiarigui">
-    <img src="https://img.shields.io/badge/GitHub-Santiago_Arrigui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-  <br/><br/>
-
-  <sub>Construyendo mi camino en tecnología, línea por línea.</sub>
+  <p><sub>Siempre aprendiendo. Siempre construyendo.</sub></p>
 
 </div>
